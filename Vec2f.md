@@ -1,4 +1,3 @@
-# Vec2f
 This class contains the `x` and `y` coordinates.
 
 ## Constructors
