@@ -1,6 +1,12 @@
 # Vec2f
 This class contains the `x` and `y` coordinates.
 
+## Constructors
+`Vec2f( void )` - Initialize all components with `0`  
+`Vec2f( const float value )` - Initialize all components with `value`  
+`Vec2f( const Vec2f& vec2f )` - Copy-constructor for another Vec2f  
+`Vec2f( const float x, const float y )` - Initialize components with `x` and `y`  
+
 ## Operators
 *This operators return a new Vec2f instance*  
 `operator +( const float summand ) const` - Addition with single value  
