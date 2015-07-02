@@ -1,0 +1,10 @@
+# Welcome to the libGeekMath wiki!
+
+This library provides basic mathematical classes and functions designed for 3D and GameEngines.
+
+## Classes
+    [Vec2f]()
+    [Vec3f]()
+    [Vec4f]()
+    [Mat3f]()
+    [Mat4f]()
